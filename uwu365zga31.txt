@@ -1,2 +1,2 @@
 
-IsBetaTester 1
+int IsBetaTester 1
